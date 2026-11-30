@@ -1,6 +1,6 @@
 # 🕯️ Lamparina no Sertão
 
-Demo 2 de um jogo de plataforma 2D side-scroll, feito na **Godot Engine 4**.
+Demo 2 de um jogo de plataforma 2D side-scroll, feito na **Godot Engine 4.7**.
 
 Numa noite escura no sertão, o jogador atravessa a fase com a luz de uma lamparina que se apaga aos poucos, enfrentando criaturas do folclore brasileiro e usando armas improvisadas.
 
@@ -75,7 +75,7 @@ Todos os arquivos ficam na raiz do repositório:
 
 ## 🛠️ Como abrir e rodar
 
-1. Instale a **Godot 4.3** ou mais nova (versão padrão, não precisa da .NET): https://godotengine.org/download
+1. Instale a **Godot 4.7** ou mais nova (versão padrão, não precisa da .NET): https://godotengine.org/download
 2. Baixe ou clone este repositório.
 3. Abra a Godot, clique em **Importar** e escolha o arquivo `project.godot`.
 4. Aperte **F5** para jogar.
